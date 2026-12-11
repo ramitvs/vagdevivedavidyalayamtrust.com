@@ -324,6 +324,8 @@ button:focus-visible {
 .news h2 {
     color: #4A0B15
 }
+.ye {color: #d4a62a
+}
 
 .news .grid {
     display: grid;
@@ -443,7 +445,7 @@ button:focus-visible {
 
 .people {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     margin-top: 28px
 }
@@ -782,6 +784,7 @@ footer p {
         width: 100%;
         justify-content: center;
         text-align: center
+		
     }
 }
 
@@ -841,6 +844,14 @@ footer p{font-size:.85rem}
 section{padding:clamp(56px,8vw,100px) 0}
 .tint{background-color:rgba(212,166,42,.08)}
 .tint2{background-color:rgba(212,166,42,.08)}
+.tint3{background: linear-gradient(135deg, var(--maroon), var(--deep));
+    border: 3px solid var(--gold);
+    border-radius: 10px;
+    padding: 34px clamp(20px, 4vw, 56px);
+    text-align: left;
+box-shadow: 0 10px 30px rgba(63, 10, 18, .25);}
+
+
 h2::after{content:"";display:block;width:84px;height:4px;margin-top:14px;border-radius:4px;background:linear-gradient(90deg,var(--saffron),var(--gold))}
 .hero h1::after,.news h2::after{background:var(--maroon)}
 .give h2::after{background:var(--gold)}
@@ -907,3 +918,33 @@ nav a:last-child{border-bottom:none}
 .nav-donate{display:flex;color:var(--gold);font-weight:700}
 .brand b{font-size:1.02rem}
 }
+
+/* Vidyarthis highlight */
+.vid-highlight{background:linear-gradient(135deg,var(--maroon),var(--deep));border:3px solid var(--gold);border-radius:10px;padding:34px clamp(20px,4vw,56px);text-align:center;box-shadow:0 10px 30px rgba(63,10,18,.25)}
+.vid-highlight p{margin:0 auto;max-width:none;color:var(--ivory);font-size:clamp(1.15rem,2.1vw,1.6rem);line-height:1.55;font-weight:500}
+
+/* Ghanapati */
+.gh-card{display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:clamp(24px,4vw,48px);align-items:center;margin-top:28px}
+.gh-card .photo{margin:0}
+.gh-card .photo img{aspect-ratio:3/4;object-fit:cover;object-position:top}
+.gh-card h3{font-size:1.6rem;margin-bottom:12px}
+.gh-card p{max-width:none;font-size:1.05rem}
+@media (max-width:700px){.gh-card{grid-template-columns:1fr}.gh-card .photo{max-width:320px;margin:0 auto}}
+
+/* Other trustees */
+.co-title{margin-top:40px}
+.people-lite{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:16px}
+.person-lite{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px 16px;text-align:center}
+.person-lite .initials{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;background:var(--maroon);color:var(--gold);font-weight:700;font-size:1.3rem;margin-bottom:10px}
+.person-lite h3{font-size:1.05rem;margin-bottom:2px}
+.person-lite em{font-style:normal;color:var(--saffron);font-weight:700;font-size:.92rem}
+@media (max-width:1024px){.people-lite{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.people-lite{grid-template-columns:1fr}}
+
+/* UPI */
+.upi{margin-top:22px;padding-top:20px;border-top:1px solid var(--gold);text-align:center}
+.upi h3{color:var(--gold);font-size:1.15rem;margin-bottom:12px}
+.upi img{width:220px;max-width:100%;margin:0 auto;border-radius:10px;background:#fff}
+.upi p{margin:10px auto 0;max-width:none}
+.bank #copy{display:flex!important;width:fit-content!important;margin-left:auto!important;margin-right:auto!important;float:none!important}
+.path-intro{max-width:none}
