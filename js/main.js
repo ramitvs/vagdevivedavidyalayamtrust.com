@@ -2,6 +2,7 @@
   var el = document.getElementById("cd"),
     t = new Date("2026-12-13T08:00:00+05:30").getTime();
   function tick() {
+    if (!el) return;
     var d = t - Date.now();
     if (d <= 0) {
       el.textContent = "Held on 13 December 2026";
